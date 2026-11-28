@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number Guessing Game – Part A</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/sound.js" defer></script>
+  <script src="js/guess.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Number Guessing Game</h1>
+    <nav>
+      <a href="memory.html">Go to Part B: Memory Matching Game &rarr;</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="toolbar">
+        <p>Clock: <span id="clock">--:--:--</span></p>
+        <button type="button" id="soundToggle" aria-pressed="true">Sound: On</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <form id="guessForm" novalidate>
+        <label for="guessInput">Guess a number between 1 and 100:</label>
+        <div class="row">
+          <input type="text" id="guessInput" inputmode="numeric"
+                 autocomplete="off" placeholder="Enter your guess...">
+          <button type="submit">Guess</button>
+        </div>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite">
+        A secret number has been chosen. Good luck!
+      </p>
+
+      <dl class="stats">
+        <div><dt>Guesses Left</dt><dd id="guessesLeft">10</dd></div>
+        <div><dt>Wins</dt><dd id="wins">0</dd></div>
+        <div><dt>Rounds</dt><dd id="rounds">0</dd></div>
+      </dl>
+
+      <p>Guesses this round: <span id="history">none yet</span></p>
+      <button type="button" id="newRoundBtn" class="secondary">Give up / New round</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Assignment 4 &ndash; Part A. Invalid entries do not use a guess; every valid guess (even a repeat) does.</p>
+  </footer>
+</body>
+</html>
